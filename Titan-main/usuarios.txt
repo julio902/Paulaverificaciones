@@ -1,0 +1,4 @@
+admin;123;administrador
+almacen;123;almacenista
+vendedor;123;vendedor
+julio;1233;administrador
